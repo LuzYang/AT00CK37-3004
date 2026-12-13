@@ -8,7 +8,7 @@
   },
   "scripts": {
     "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
-    "coverage": "npm test -- --coverage --coverageReporter=text --coverageReporters=lcov"
+    "coverage": "node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage --coverageReporters=text --coverageReporters=lcov"
   },
   "repository": {
     "type": "git",
